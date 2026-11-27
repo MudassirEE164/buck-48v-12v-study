@@ -1,0 +1,102 @@
+LTspice 26.0.1 for Windows
+Circuit: E:\Development\syn_buck_48V_study\ltspice_files\synch_buck_final_48v.net
+Start Time: Thu Nov 26 14:50:34 2026
+
+.step rload=1.2
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rload=1.5
+Direct Newton iteration succeeded in finding operating point.
+
+.step rload=2.4
+Direct Newton iteration succeeded in finding operating point.
+
+.step rload=3
+Direct Newton iteration succeeded in finding operating point.
+
+.step rload=6
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 37.818 seconds.
+
+Files loaded:
+E:\Development\syn_buck_48V_study\ltspice_files\synch_buck_final_48v.net
+C:\Users\Mudassir\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Mudassir\AppData\Local\LTspice\lib\cmp\standard.mos
+
+
+Measurement: vswpk
+  step	MAX(V(sw) )	FROM	TO
+     1	105.612884521	0.0002	0.0003
+     2	95.5622711182	0.0002	0.0003
+     3	78.1104507446	0.0002	0.0003
+     4	71.561126709	0.0002	0.0003
+     5	57.1545677185	0.0002	0.0003
+
+Measurement: overlap2
+  step	INTEG(u(V(g1,sw)-2)*u(V(g2)-2) )	FROM	TO
+     1	0	0.00028	0.0003
+     2	0	0.00028	0.0003
+     3	0	0.00028	0.0003
+     4	0	0.00028	0.0003
+     5	0	0.00028	0.0003
+
+Measurement: g2bump
+  step	MAX(V(g2) )	FROM	TO
+     1	0.832467377186	0.00028995	0.0002903
+     2	0.830570995808	0.00028995	0.0002903
+     3	0.82613503933	0.00028995	0.0002903
+     4	0.823993742466	0.00028995	0.0002903
+     5	0.81685757637	0.00028995	0.0002903
+
+Measurement: pin
+  step	AVG(-48*I(V1) )	FROM	TO
+     1	133.919237033	0.0002	0.0003
+     2	107.648259442	0.0002	0.0003
+     3	67.4725735678	0.0002	0.0003
+     4	53.8338624104	0.0002	0.0003
+     5	26.299631997	0.0002	0.0003
+
+Measurement: pout
+  step	AVG(V(out)*V(out)/Rload )	FROM	TO
+     1	123.110522807	0.0002	0.0003
+     2	99.3673811036	0.0002	0.0003
+     3	63.0528674778	0.0002	0.0003
+     4	50.7857368348	0.0002	0.0003
+     5	26.1006401602	0.0002	0.0003
+
+Measurement: e1
+  step	0.5*20u*I(L1)*I(L1)+0.5*100u*V(out)*V(out) 	at
+     1	0.00818945081981	0.0003
+     2	0.00792931517637	0.0003
+     3	0.00769538003665	0.0003
+     4	0.00766791888431	0.0003
+     5	0.00777388877747	0.0003
+
+Measurement: e0
+  step	0.5*20u*I(L1)*I(L1)+0.5*100u*V(out)*V(out) 	at
+     1	0.00816309769176	0.0002
+     2	0.00792520980775	0.0002
+     3	0.00775494822337	0.0002
+     4	0.00776303934161	0.0002
+     5	0.00796133836819	0.0002
+
+Measurement: pin_c
+  step	pin-(e1-e0)/100u
+     1	133.655705752
+     2	107.607205756
+     3	68.068255435
+     4	54.7850669834
+     5	28.1741279043
+
+Measurement: eff_c
+  step	100*pout/pin_c
+     1	92.1101887228
+     2	92.3426831924
+     3	92.6318253271
+     4	92.6999630213
+     5	92.6404545649

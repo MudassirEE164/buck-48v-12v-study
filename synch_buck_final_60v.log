@@ -1,0 +1,25 @@
+LTspice 26.0.1 for Windows
+Circuit: E:\Data\6th sem\PE\synch_buck_final_60v.net
+Start Time: Sun Nov 22 14:37:16 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 6.814 seconds.
+
+Files loaded:
+E:\Data\6th sem\PE\synch_buck_final_60v.net
+C:\Users\Mudassir\AppData\Local\LTspice\lib\cmp\standard.dio
+C:\Users\Mudassir\AppData\Local\LTspice\lib\cmp\standard.mos
+
+vswpk: MAX(V(sw) )=116.362915039 FROM 0.0002 TO 0.0003
+overlap2: INTEG(u(V(g1,sw)-2)*u(V(g2)-2) )=0 FROM 0.00028 TO 0.0003
+g2bump: MAX(V(g2) )=0.833319783211 FROM 0.00028995 TO 0.0002903
+pin: AVG(-60*I(V1) )=131.667264313 FROM 0.0002 TO 0.0003
+pout: AVG(V(out)*V(out)/1.2 )=118.837147835 FROM 0.0002 TO 0.0003
+e1: 0.5*20u*I(L1)*I(L1)+0.5*100u*V(out)*V(out) =0.00788340316057 at 0.0003
+e0: 0.5*20u*I(L1)*I(L1)+0.5*100u*V(out)*V(out) =0.00786190387132 at 0.0002
+pin_c: pin-(e1-e0)/100u=131.452271421
+eff_c: 100*pout/pin_c=90.4032669427
