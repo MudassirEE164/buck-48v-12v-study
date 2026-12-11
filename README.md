@@ -5,8 +5,6 @@
 > **Status:** Simulation-verified; PCB designed, not fabricated or tested.
 
 | Top 3D Render | Bottom 3D Render |
-| :---: | :---: |
-| ![PCB Top View](hardware/images/buck-48v-12v_pcb_top.png) | ![PCB Bottom View](hardware/images/buck-48v-12v_pcb_bottom.png) |
 
 ### Architecture & Layout Highlights
 - **4-Layer Stackup:** `F.Cu` (high-current power paths and local routing), `In1.Cu` (unbroken `GND` reference plane), `In2.Cu` (secondary `GND` plane), and `B.Cu` (low-speed routing + `GND` pour).
